@@ -3,9 +3,10 @@ import catForearmMarkup from "./cat-forearm.svg?raw";
 import { claimStartPawPlay } from "./start-paw-session";
 
 // Must match the proportions of cat-forearm.svg, which is 260 units wide: the solid white back of
-// the paw is about 150 units behind the tip of the toes.
-const ARM_WIDTH_PIXELS = 110;
-const TIP_TO_PAW_CENTER_PIXELS = 65;
+// the paw is about 150 units behind the tip of the toes. The paw is about as wide as the ⓘ button,
+// so it covers the button without being bigger.
+const ARM_WIDTH_PIXELS = 66;
+const TIP_TO_PAW_CENTER_PIXELS = 39;
 
 // When a session starts, a cat's forearm reaches down from the top edge of the screen, covers the
 // ⓘ button for a moment and withdraws, so new players notice the button. It plays once per
