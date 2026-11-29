@@ -10,9 +10,9 @@
 // The folder the worker lives in is part of the prefix, so the game at /linkedin-tango/ and a
 // test build at /linkedin-tango/test/ never delete each other's cache.
 const CACHE_PREFIX = `tango-${new URL("./", self.location).pathname}-`;
-const CACHE_VERSION = "305e4264cc83";
+const CACHE_VERSION = "17e7b1f279a6";
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
-const PRECACHE_PATHS = JSON.parse("[\"./\",\"apple-touch-icon.png\",\"assets/index-BMm_KnfO.js\",\"assets/index-DhpoW0TR.css\",\"assets/success-ClaQpYIQ.wav\",\"favicon.svg\",\"icon-192.png\",\"icon-512.png\",\"icon-maskable-512.png\",\"index.html\",\"manifest.webmanifest\"]");
+const PRECACHE_PATHS = JSON.parse("[\"./\",\"apple-touch-icon.png\",\"assets/index-BWndJPgL.js\",\"assets/index-DhpoW0TR.css\",\"assets/success-ClaQpYIQ.wav\",\"favicon.svg\",\"icon-192.png\",\"icon-512.png\",\"icon-maskable-512.png\",\"index.html\",\"manifest.webmanifest\"]");
 
 // The page asks for its scripts with an Origin header and the worker stores them without one.
 // A server that answers "Vary: Origin" (vite preview does) would then never match, so the
