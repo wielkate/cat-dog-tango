@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ChangeHistory, type CellChange } from "./history";
+import { ChangeHistory, type CellChange } from "./change-history";
 import { CAT } from "./symbols";
 
 const firstChange: CellChange = {

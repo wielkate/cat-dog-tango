@@ -208,13 +208,17 @@ export class GamePage {
     this.render();
   }
 
-  private pickNextPuzzle(): Puzzle {
+  private pickNextBoardId(): number {
     const solvedBoardIds = this.solvedBoards.getBoardIds(
       this.selectedDifficulty,
     );
+    return this.puzzleLibrary.pickBoardId(solvedBoardIds);
+  }
+
+  private pickNextPuzzle(): Puzzle {
     return this.puzzleLibrary.getPuzzle(
       this.selectedDifficulty,
-      this.puzzleLibrary.pickBoardId(solvedBoardIds),
+      this.pickNextBoardId(),
     );
   }
 
@@ -224,10 +228,7 @@ export class GamePage {
   }
 
   private startNextPuzzle(): void {
-    const solvedBoardIds = this.solvedBoards.getBoardIds(
-      this.selectedDifficulty,
-    );
-    this.startPuzzleWithId(this.puzzleLibrary.pickBoardId(solvedBoardIds));
+    this.startPuzzleWithId(this.pickNextBoardId());
   }
 
   private startPuzzleWithId(boardId: number): void {

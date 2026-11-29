@@ -22,7 +22,6 @@ export class SuccessSound {
     return this.audioContext.decodeAudioData(fileBytes);
   }
 
-  // Plays the sound PLAY_COUNT times in a row, each starting exactly when the previous one ends.
   private async playOnce(): Promise<void> {
     const sound = await this.decodedSound;
     // Browsers keep the context suspended until the player has interacted with the page.

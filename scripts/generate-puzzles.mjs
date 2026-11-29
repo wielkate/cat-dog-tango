@@ -93,7 +93,7 @@ function createAllBoards() {
       const next = [...rows, row];
       if (
         CELLS.slice(0, BOARD_SIZE).every((column) =>
-          isLineValid(next.map((r) => r[column])),
+          isLineValid(next.map((nextRow) => nextRow[column])),
         )
       ) {
         addRows(next);
@@ -116,9 +116,12 @@ function createRandom(seed) {
 
 function shuffle(items, random) {
   const result = [...items];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
+  for (let lastIndex = result.length - 1; lastIndex > 0; lastIndex--) {
+    const swapIndex = Math.floor(random() * (lastIndex + 1));
+    [result[lastIndex], result[swapIndex]] = [
+      result[swapIndex],
+      result[lastIndex],
+    ];
   }
   return result;
 }
@@ -241,7 +244,7 @@ function createPuzzle(board, boardIndex, difficultyIndex, settings, clueIndex) {
 }
 
 function encodePuzzle(clues) {
-  const byNumber = (a, b) => a - b;
+  const byNumber = (first, second) => first - second;
   const cells = [...clues.givenCells].sort(byNumber);
   const edges = listUsefulEdges(clues).sort(byNumber);
   return `${cells.join(",")}|${edges.join(",")}`;

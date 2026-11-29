@@ -12,7 +12,7 @@ describe("pickWeightedItem", () => {
       pickWeightedItem(
         () => 0,
         VISITS,
-        (v) => v.weight,
+        (visit) => visit.weight,
       ).name,
     ).toBe("often");
   });
@@ -22,7 +22,7 @@ describe("pickWeightedItem", () => {
       pickWeightedItem(
         () => 0.999,
         VISITS,
-        (v) => v.weight,
+        (visit) => visit.weight,
       ).name,
     ).toBe("rarely");
   });
@@ -32,7 +32,7 @@ describe("pickWeightedItem", () => {
       pickWeightedItem(
         () => index / 100,
         VISITS,
-        (v) => v.weight,
+        (visit) => visit.weight,
       ),
     );
     const rarelyCount = picks.filter((visit) => visit.name === "rarely").length;
