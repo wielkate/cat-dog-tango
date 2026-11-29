@@ -131,8 +131,9 @@ function findSandwichDeductions(board: Board, line: Line): Deduction[] {
       const firstValue = board.getValue(firstPosition);
       const lastValue = board.getValue(lastPosition);
       const areEndsIdentical = firstValue !== null && firstValue === lastValue;
+      const isMiddleEmpty = board.isEmpty(middlePosition);
 
-      if (!areEndsIdentical || !board.isEmpty(middlePosition)) {
+      if (!areEndsIdentical || !isMiddleEmpty) {
         return [];
       }
 

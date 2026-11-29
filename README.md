@@ -138,7 +138,7 @@ linkedin-tango/
 │   │   ├── puzzle-library.ts PuzzleLibrary class: decodes puzzles from src/data and picks the next board
 │   │   ├── puzzle-game.ts    PuzzleGame class: one puzzle being played (clicks, undo, hint, solve)
 │   │   ├── difficulty.ts     the difficulty levels and their labels
-│   │   ├── history.ts        ChangeHistory class: change history used by the undo button
+│   │   ├── change-history.ts ChangeHistory class: change history used by the undo button
 │   │   └── solved-boards.ts  SolvedBoards class: solved boards per level (localStorage)
 │   ├── hints/                the hint button
 │   │   ├── hint.ts           Hint and findHint(): picks the cell for the hint button

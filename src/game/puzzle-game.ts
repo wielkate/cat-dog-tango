@@ -1,6 +1,6 @@
 import type { Board } from "./board";
 import { toCellKey, type CellKey, type CellPosition } from "./cell-position";
-import { ChangeHistory } from "./history";
+import { ChangeHistory } from "./change-history";
 import { createLockedCellKeys, createStartBoard, type Puzzle } from "./puzzle";
 import { findCellsBreakingRules, isSolved } from "./rules";
 import { fillBoardWithSolution } from "./solution";
