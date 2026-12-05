@@ -1,6 +1,6 @@
 # Development guide
 
-Technical notes for **Cat & Dog Tango**.
+Technical notes for **Cat & Dog**.
 
 For what the game is and how it looks, see the [README](README.md).
 

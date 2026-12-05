@@ -371,7 +371,7 @@ export class GamePage {
     this.hintButton.disabled = isSolved || isPaused;
     this.solveButton.disabled = isSolved || isPaused;
     this.timerDisplay.render();
-    this.titleElement.textContent = `Tango #${formatNumberWithSpaces(this.game.puzzle.id)}`;
+    this.titleElement.textContent = `Cat & Dog #${formatNumberWithSpaces(this.game.puzzle.id)}`;
     this.statusElement.textContent = this.createStatusMessage(isSolved);
   }
 

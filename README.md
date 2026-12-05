@@ -1,4 +1,4 @@
-# 🐱 Cat & Dog Tango 🐶
+# 🐱 Cat & Dog 🐶
 
 **Love LinkedIn's Tango as much as I do? Try a pet version.**
 
@@ -47,4 +47,4 @@ Fill the 6×6 grid with cats and dogs. Free, in your browser, nothing to install
 
 ---
 
-An unofficial fan project, not affiliated with LinkedIn.
+An unofficial fan project inspired by LinkedIn's Tango. Not affiliated with or endorsed by LinkedIn.
