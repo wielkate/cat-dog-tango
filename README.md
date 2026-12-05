@@ -4,7 +4,7 @@
 
 Fill the 6×6 grid with cats and dogs. Free, in your browser, nothing to install.
 
-### [▶ Play now](https://wielkate.github.io/linkedin-tango/)
+### [▶ Play now](https://wielkate.github.io/cat-dog-tango/)
 
 <p align="center">
   <img src="docs/images/play.gif" alt="A cat's paw taps the info button, a hint explains the next move, pets peek in, the board is solved and confetti falls" width="280">
