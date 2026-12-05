@@ -1,6 +1,6 @@
 {
-  "name": "Cat & Dog Tango",
-  "short_name": "Tango",
+  "name": "Cat & Dog",
+  "short_name": "Cat & Dog",
   "description": "A free puzzle with 11 222 boards in three difficulty levels. Fill the grid with cats and dogs.",
   "start_url": "./",
   "scope": "./",

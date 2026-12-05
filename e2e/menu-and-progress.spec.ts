@@ -37,7 +37,7 @@ test("the menu opens the board whose number is typed", async ({ page }) => {
   await page.getByLabel("Board number").press("Enter");
 
   await expect(page).toHaveURL(/#easy\/77$/);
-  await expect(page.locator("#title")).toHaveText("Tango #77");
+  await expect(page.locator("#title")).toHaveText("Cat & Dog #77");
   await expect(page.locator("#menu-drawer")).not.toHaveClass(/open/);
 });
 

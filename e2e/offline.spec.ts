@@ -39,7 +39,7 @@ test("opens the game again without a network", async ({ page, context }) => {
   await page.waitForSelector("#board .cell");
 
   await expect(getCells(page)).toHaveCount(36);
-  await expect(page.locator("#title")).toHaveText("Tango #1");
+  await expect(page.locator("#title")).toHaveText("Cat & Dog #1");
 });
 
 test("links a manifest that names the game", async ({ page }) => {
@@ -53,5 +53,5 @@ test("links a manifest that names the game", async ({ page }) => {
     return response.json();
   });
 
-  expect(manifest.name).toBe("Cat & Dog Tango");
+  expect(manifest.name).toBe("Cat & Dog");
 });
