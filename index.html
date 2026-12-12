@@ -15,11 +15,36 @@
       property="og:description"
       content="A free browser puzzle with 11 222 boards in three difficulty levels. Fill the grid with cats and dogs."
     />
+    <meta property="og:site_name" content="Cat &amp; Dog" />
+    <meta
+      property="og:url"
+      content="https://wielkate.github.io/cat-dog-tango/"
+    />
+    <meta
+      property="og:image"
+      content="https://wielkate.github.io/cat-dog-tango/social-preview.png"
+    />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta
+      property="og:image:alt"
+      content="An orange paw print on a dark background"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cat &amp; Dog" />
+    <meta
+      name="twitter:description"
+      content="A free browser puzzle with 11 222 boards in three difficulty levels. Fill the grid with cats and dogs."
+    />
+    <meta
+      name="twitter:image"
+      content="https://wielkate.github.io/cat-dog-tango/social-preview.png"
+    />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-bI36DosH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DhpoW0TR.css">
+    <script type="module" crossorigin src="./assets/index-CyNcFRpv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Do5pRZfT.css">
   </head>
   <body>
     <main>
@@ -49,7 +74,11 @@
           </button>
         </div>
         <div id="board-area">
-          <div id="board"></div>
+          <div
+            id="board"
+            role="group"
+            aria-label="Game board. Arrow keys move between cells, Enter or Space changes a cell."
+          ></div>
           <aside id="hint-note" aria-live="polite" hidden>
             <h2>💡 Hint</h2>
             <p id="hint-note-text"></p>
