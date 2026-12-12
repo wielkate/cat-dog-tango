@@ -1,5 +1,8 @@
 # 🐱 Cat & Dog 🐶
 
+[![CI](https://github.com/wielkate/cat-dog-tango/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/wielkate/cat-dog-tango/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Love LinkedIn's Tango as much as I do? Try a pet version.**
 
 Fill the 6×6 grid with cats and dogs. Free, in your browser, nothing to install.
@@ -17,6 +20,8 @@ Fill the 6×6 grid with cats and dogs. Free, in your browser, nothing to install
   Every puzzle has exactly one solution and can be solved by pure logic. No guessing.
 - 🐕 **Pets drop by.** A cat's paw says hello when you arrive, and now and then a cat or a dog
   peeks in to look at your board. 12 breeds.
+- ♿ **Accessible.** Play with the keyboard (arrow keys to move, Enter to change a cell). Every cell and clue
+  has a spoken description for screen readers, and an automated axe check runs in CI.
 - 📱 **Everywhere.** Works on phone and desktop, remembers the boards you solved, and plays offline once opened.
 
 ## UI

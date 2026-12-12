@@ -1,6 +1,6 @@
 name: Deploy master build
 
-# Publishes the built game from master to https://wielkate.github.io/linkedin-tango/.
+# Publishes the built game from master to https://wielkate.github.io/cat-dog-tango/.
 #
 # Both this workflow and deploy-test.yml write to the gh-pages branch: this one to its root,
 # the other one to its test/ folder. keep_files stops each of them from deleting the other's files.

@@ -1,6 +1,6 @@
 name: Deploy test build
 
-# Publishes a build to https://wielkate.github.io/linkedin-tango/test/ so a pull request or an
+# Publishes a build to https://wielkate.github.io/cat-dog-tango/test/ so a pull request or an
 # experiment can be tried on a phone before it reaches master. The newest build replaces the
 # previous one: there is one test site, not one per pull request.
 #
