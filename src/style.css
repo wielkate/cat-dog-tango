@@ -92,6 +92,11 @@ main {
   padding: 0;
 }
 
+.cell:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
 .cell.locked {
   background: var(--surface-locked);
   cursor: default;

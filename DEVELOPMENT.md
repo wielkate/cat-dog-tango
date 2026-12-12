@@ -82,16 +82,15 @@ decoded is explained at the top of [`scripts/generate-puzzles.mjs`](scripts/gene
 ## Project structure
 
 ```
-linkedin-tango/
+cat-dog-tango/
 ├── .github/workflows/
 │   ├── ci.yml            lint, type check, unit tests with coverage, build and end-to-end tests
 │   ├── deploy.yml        publishes master to GitHub Pages
 │   └── deploy-test.yml   publishes a pull request or branch as a test site
 ├── .husky/pre-commit     runs lint-staged (ESLint and Prettier on the staged files)
 ├── .run/
-│   └── dev.run.xml       WebStorm run configuration that starts `npm run dev`
+│   └── Run Application.run.xml  WebStorm run configuration that starts `npm run dev`
 ├── docs/
-│   ├── DEVELOPMENT.md        this file
 │   └── images/               the screenshots and the GIF shown in README.md
 ├── e2e/                  Playwright end-to-end tests, one spec file per area of the game
 ├── example/
@@ -102,6 +101,7 @@ linkedin-tango/
 │   ├── favicon.svg           the browser-tab icon (a cat and a dog)
 │   ├── apple-touch-icon.png  the same icon as a 180×180 PNG for iOS home screens
 │   ├── icon-192.png, icon-512.png, icon-maskable-512.png  the icon for installing the game as an app
+│   ├── social-preview.png    the 1280×640 image shown when a link to the game is shared
 │   └── manifest.webmanifest  the app name, colours and icons used when the game is installed
 ├── scripts/
 │   ├── generate-puzzles.mjs  generates src/data (all boards and their puzzles)
@@ -144,6 +144,8 @@ linkedin-tango/
 │   ├── ui/                   the page: board, buttons, timer
 │   │   ├── game-page.ts      GamePage class: connects the page to the game, the stopwatch and the progress
 │   │   ├── board-view.ts     BoardView class: builds the DOM for the board and positions the hints
+│   │   ├── cell-label.ts     the spoken description of a cell and of an edge hint, for screen readers
+│   │   ├── cell-navigation.ts  which cell an arrow key moves to
 │   │   ├── difficulty-picker.ts  DifficultyPicker class: difficulty buttons
 │   │   ├── stopwatch.ts      Stopwatch class
 │   │   ├── timer-display.ts  TimerDisplay class: shows the stopwatch time
@@ -188,6 +190,8 @@ linkedin-tango/
 ├── .npmrc                npm settings: enforce the Node version
 ├── .nvmrc                Node version for nvm (26)
 ├── CLAUDE.md             code style and workflow rules (also read by Claude Code)
+├── DEVELOPMENT.md        this file
+├── LICENSE               MIT license
 ├── README.md             the front page: what the game is and how it looks
 ├── eslint.config.js      ESLint rules
 ├── playwright.config.ts  end-to-end test settings: builds the game and serves it on port 4173
@@ -205,10 +209,10 @@ linkedin-tango/
 Two workflows publish to the `gh-pages` branch, which GitHub Pages serves
 (Settings > Pages > Source: Deploy from a branch > `gh-pages` / root):
 
-| Address                                           | Built from                                                                                                                 | Workflow                            |
-| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| `https://wielkate.github.io/linkedin-tango/`      | `master`, on every push                                                                                                    | `.github/workflows/deploy.yml`      |
-| `https://wielkate.github.io/linkedin-tango/test/` | PR from this repository (every push to it), or any branch started by hand under Actions > Deploy test build > Run workflow | `.github/workflows/deploy-test.yml` |
+| Address                                          | Built from                                                                                                                 | Workflow                            |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| `https://wielkate.github.io/cat-dog-tango/`      | `master`, on every push                                                                                                    | `.github/workflows/deploy.yml`      |
+| `https://wielkate.github.io/cat-dog-tango/test/` | PR from this repository (every push to it), or any branch started by hand under Actions > Deploy test build > Run workflow | `.github/workflows/deploy-test.yml` |
 
 There is one test site: the newest test build replaces the previous one. Both sites share one
 origin, so they share `localStorage` (solved boards and times). Their offline caches are kept
